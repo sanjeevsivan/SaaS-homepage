@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>SaaSify – Modern SaaS</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      background: #f7f8fc;
+      color: #222;
+    }
+
+    header {
+      background: white;
+      padding: 20px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+    }
+
+    header h2 {
+      color: #4f46e5;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #444;
+    }
+
+    nav button {
+      padding: 8px 16px;
+      border: none;
+      background: #4f46e5;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .hero {
+      height: 80vh;
+      background: linear-gradient(135deg, #4f46e5, #6366f1);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 0 10%;
+    }
+
+    .hero h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 30px;
+    }
+
+    .hero button {
+      padding: 12px 24px;
+      margin: 0 10px;
+      border-radius: 6px;
+      border: none;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: white;
+      color: #4f46e5;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border: 2px solid white;
+      color: white;
+    }
+
+    .features {
+      padding: 80px 8%;
+      text-align: center;
+    }
+
+    .features h2 {
+      margin-bottom: 40px;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+    }
+
+    .feature-card {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    }
+
+    .pricing {
+      background: #eef2ff;
+      padding: 80px 8%;
+      text-align: center;
+    }
+
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .price-card {
+      background: white;
+      padding: 30px;
+      border-radius: 10px;
+    }
+
+    .price {
+      font-size: 2rem;
+      margin: 20px 0;
+      color: #4f46e5;
+    }
+
+    .cta {
+      padding: 80px 8%;
+      text-align: center;
+      background: #111;
+      color: white;
+    }
+
+    .cta button {
+      padding: 14px 28px;
+      border: none;
+      background: #4f46e5;
+      color: white;
+      border-radius: 6px;
+      margin-top: 20px;
+      cursor: pointer;
+    }
+
+    footer {
+      background: #000;
+      color: #aaa;
+      text-align: center;
+      padding: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h2>SaaSify</h2>
+    <nav>
+      <a href="#">Features</a>
+      <a href="#">Pricing</a>
+      <a href="#">Contact</a>
+      <button>Login</button>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>Build Faster with SaaSify</h1>
+      <p>The all-in-one platform to grow, automate, and scale your business.</p>
+      <button class="btn-primary">Get Started</button>
+      <button class="btn-secondary">Live Demo</button>
+    </div>
+  </section>
+\
+  <section class="features">
+    <h2>Powerful Features</h2>
+    <div class="feature-grid">
+      <div class="feature-card">
+        <h3>Analytics</h3>
+        <p>Real-time insights to track performance.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Automation</h3>
+        <p>Automate tasks and save time.</p>
+      </div>
+      <div class="feature-card">
+        <h3>Security</h3>
+        <p>Enterprise-grade data protection.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pricing">
+    <h2>Simple Pricing</h2>
+    <div class="pricing-grid">
+      <div class="price-card">
+        <h3>Starter</h3>
+        <p class="price">$9/mo</p>
+      </div>
+      <div class="price-card">
+        <h3>Pro</h3>
+        <p class="price">$29/mo</p>
+      </div>
+      <div class="price-card">
+        <h3>Enterprise</h3>
+        <p class="price">Custom</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <h2>Start your free trial today</h2>
+    <button>Get Started Free</button>
+  </section>
+
+  <footer>
+    <p>© 2025 SaaSify. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
